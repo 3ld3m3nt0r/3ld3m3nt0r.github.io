@@ -11,9 +11,20 @@ logo:
   alt: "Philadelphia 76ers"
 ---
 
-Desde apartir de ahora mi equipo favorito, la plantilla habla por si sola :)
+Desde ahora mi equipo favorito, la plantilla habla por si sola :)
 
 ![alt text](/assets/writeups/equipo_76.png)
+
+> Porfavor, que nadie hable de los partidos de pretemporada, si?
+{: .prompt-info }
+
+Mar., 20 de Oct.
+
+![alt text](/assets/writeups/1er_partido.png){: w="600" h="600" }
+
+Jue., 22 de Oct.
+
+![alt text](/assets/writeups/2do_partido.png){: w="600" h="600" }
 
 ## Tyrese Maxey (Base)
 

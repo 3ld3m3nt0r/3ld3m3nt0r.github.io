@@ -5,7 +5,7 @@ title: Acerca del blog
 order: 4
 ---
 
-> Hola!!! Bienvenido a mi rincón del internet. Espero que te guste lo que subo (y lo que iré subiendo por aquí).
+> I'm back
 {: .prompt-tip }
 
 ## Certificaciones:
